@@ -8,10 +8,9 @@ directions = [N,E,S,W]
 def make_gold(N=100000):
     clear()
     start = num_items(Items.Gold)
-    #move_to_origin()
-    # for i in range(get_world_size()//2-1):
-        # move(North)
-        # move(East)
+    # 12.16 without initial move, 13.54 with
+    #  without 12.38 initial move, 12.86 with
+    # move_to(get_world_size()//2,get_world_size()//2)
     while num_items(Items.Gold) - start < N:
         if num_items(Items.Weird_Substance) < 10000:
             make_weird()
